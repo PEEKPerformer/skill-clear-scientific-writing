@@ -21,6 +21,7 @@ When writing claims something is "important" or "significant" or "novel"—ask: 
 3. **Replace vague attribution** - "Studies have shown" → cite specific papers
 4. **Add specifics** - numbers, conditions, comparisons to prior work
 5. **Verify claims** - if a citation exists, does it actually support the claim?
+6. **Don't settle for clean** - reject your first phrasing of any sentence that carries weight. Your default is the average of everything you've seen. The right sentence is past that.
 
 ## Reference Files
 
@@ -35,6 +36,7 @@ Consult these for detailed patterns and examples:
 | `references/FORMULAS.md` | Generic intro/methods/discussion/conclusion patterns |
 | `references/FALSE_GOOD_WRITING.md` | Things that sound analytical but aren't |
 | `references/SELF_DIAGNOSIS.md` | Questions to ask your draft |
+| `references/CRAFT.md` | Fighting past clean toward great — finding the right words |
 
 ## Quick Reference: Words to Question
 
