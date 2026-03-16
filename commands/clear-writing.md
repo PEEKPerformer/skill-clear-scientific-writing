@@ -1,6 +1,6 @@
 ---
 name: clear-scientific-writing
-description: Edit and improve scientific writing by eliminating vague significance-language, formulaic structures, and abstract vocabulary. Use when reviewing papers, abstracts, methods sections, or technical documents. Transforms generic claims into specific, substantive content.
+description: Use whenever writing, editing, drafting, or reviewing scientific text. Triggers on papers, abstracts, introductions, methods, results, discussions, conclusions, figure captions, grant proposals, thesis chapters, literature reviews, cover letters to editors, or any academic/technical prose. Also triggers when the user asks to "write a paragraph," "draft a section," "help me with my paper," "edit this," "review my writing," "improve this text," or provides scientific text for feedback. This skill should be active for ALL scientific writing tasks, not just explicit editing requests.
 ---
 
 # Clear Scientific Writing

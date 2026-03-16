@@ -1,7 +1,7 @@
 {
   "name": "clear-scientific-writing",
-  "description": "Edit and improve scientific writing by eliminating vague significance-language, formulaic structures, and abstract vocabulary. Use when reviewing papers, abstracts, or technical documents for clarity and specificity.",
-  "version": "1.2.0",
+  "description": "Use whenever writing, editing, drafting, or reviewing scientific text — papers, abstracts, introductions, methods, results, discussions, conclusions, figure captions, grant proposals, thesis chapters, or any academic prose. Triggers on 'write a paragraph', 'draft a section', 'help with my paper', 'edit this', 'review my writing', or any scientific text provided for feedback.",
+  "version": "1.3.0",
   "author": {
     "name": "BrendenSkills",
     "email": "brendenferland@gmail.com"
