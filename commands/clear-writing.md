@@ -1,5 +1,5 @@
 ---
-name: clear-writing
+name: clear-scientific-writing
 description: Edit and improve scientific writing by eliminating vague significance-language, formulaic structures, and abstract vocabulary. Use when reviewing papers, abstracts, methods sections, or technical documents. Transforms generic claims into specific, substantive content.
 ---
 
