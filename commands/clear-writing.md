@@ -38,7 +38,7 @@ When writing claims something is "important" or "significant" or "novel"—ask: 
 | `references/FALSE_GOOD_WRITING.md` | Things that sound analytical but aren't |
 | `references/SELF_DIAGNOSIS.md` | Questions to ask your draft |
 | `references/CRAFT.md` | Fighting past clean toward great — finding the right words |
-| `references/ADAMSON_VOICE.md` | Real passages from Adamson group papers, organized by writing pattern |
+| `references/ADAMSON_VOICE.md` | **Only load when writing/drafting for the Adamson group, NOT when editing others' work.** Real passages organized by writing pattern. |
 
 ## Quick Reference: Words to Question
 
