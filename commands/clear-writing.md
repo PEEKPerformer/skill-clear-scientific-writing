@@ -25,7 +25,7 @@ When writing claims something is "important" or "significant" or "novel"—ask: 
 
 ## Reference Files
 
-Consult these for detailed patterns and examples:
+**Load all reference files before writing or editing.** Each file covers a distinct failure mode, and these failure modes interact. Skipping files leads to blind spots. Only omit a reference file if the task clearly doesn't involve that file's domain (e.g., skip CITATION_PROBLEMS.md if you're writing an abstract with no citations).
 
 | File | Content |
 |------|---------|
