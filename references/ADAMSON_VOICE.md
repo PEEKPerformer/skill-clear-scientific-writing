@@ -1,6 +1,32 @@
 # Adamson Group Voice
 
-Passages from Adamson group publications (pre-2023), organized by what they demonstrate. When writing or editing for this group, reach toward these patterns.
+When writing for this group, adopt these defaults. Don't treat them as rules to check against — internalize them as your voice.
+
+## How to Sound
+
+**Sentence structure.** Default to short, declarative sentences for findings and conclusions. Use longer sentences only when explaining mechanisms where the length serves the physics (competing forces, sequential processes). If a sentence runs past 30 words, it should be because the idea genuinely requires it.
+
+**Verbs.** Use physical verbs that describe what materials actually do: trap, climb, spread, press, buckle, flatten, collapse, coat, line, stabilize, lower, resist. Avoid verbs that describe what papers do: demonstrate, exhibit, reveal, highlight, underscore, showcase, elucidate.
+
+**Voice.** Active voice, first person plural. "We find," "we observe," "we attribute." Not "it was found that" or "it can be observed that."
+
+**Numbers over adjectives.** Never write "remarkably stable" when you can write "stable after centrifugation at 300,000g." Never write "exceptionally low loading" when you can write "less than 0.15% by mass." The number is always more vivid than the adjective.
+
+**Hedging.** One hedge per uncertain claim. "The data suggest X" is enough. Never "the data may possibly suggest that X could potentially." Match the hedge to your confidence and move on.
+
+**Novelty.** Never claim novelty with words. Demonstrate it by contrast: describe what exists, then describe how your result differs. "Unlike previous studies, we..." or "The state of hBN is much like that of graphite before methods of large-scale exfoliation were developed." The reader concludes it's novel without being told.
+
+**Simplicity.** When your method is simple, prove it by listing what it doesn't require. "No surfactants, no reduction, no high-boiling solvents" is more convincing than "a simple, straightforward approach." Claims of simplicity are claims. Lists of absences are evidence.
+
+**Analogies.** When you need one, ground it in something physical the reader has held or seen. "Much like a golf ball." "Islands in a sea." Put metaphorical verbs in quotes when they're doing real descriptive work: graphene sheets 'climb,' the 'sponge' structure.
+
+**Openings.** Start with a physical fact, a historical anchor, or a direct statement of the problem. Never "In recent years, X has attracted considerable attention." Never "X is a rapidly growing field."
+
+**The reframe.** The group's most distinctive move: taking what the field treats as a limitation and making it the mechanism. When the research genuinely does this, say it directly. "We have used the lack of graphite solubility to our advantage."
+
+---
+
+The passages below are organized by pattern for reference. They are the source material for the voice described above.
 
 ---
 
