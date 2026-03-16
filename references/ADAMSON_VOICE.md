@@ -1,0 +1,203 @@
+# Adamson Group Voice
+
+Passages from Adamson group publications (pre-2023), organized by what they demonstrate. When writing or editing for this group, reach toward these patterns.
+
+---
+
+## Opening Moves
+
+How the group starts a paper. No grand claims about the field's importance. State the problem, the physics, or the gap directly.
+
+> "Exfoliating graphite into its component graphene layers requires work against thermodynamics."
+> — Woltornist et al., Adv. Mater., 2017
+
+> "Even a cursory search of the scientific literature reveals thousands of articles describing studies of oxidized graphite (GO). These articles date all the way back to 1859 with the attempt by Brodie to determine the molecular weight of carbon."
+> — Zhang et al., Carbon, 2019
+
+> "Hexagonal boron nitride (hBN) is a thermally stable material with uses ranging from cosmetics to high temperature lubricants."
+> — Cui et al., Small, 2014
+
+Pattern: start with a physical fact, a historical anchor, or a direct statement of the challenge. Never "In recent years, X has attracted considerable attention."
+
+---
+
+## The Reframe
+
+The group's signature move: taking what the field treats as a limitation and making it the mechanism. This appears across more than a decade of papers.
+
+> "Unlike the previous studies, we have used the lack of graphite solubility to our advantage."
+> — Woltornist et al., ACS Nano, 2013
+
+> "Rather than considering graphene's aversion to both aqueous and organic phases a detriment, we take advantage of it."
+> — Brown et al., J. Colloid Interface Sci., 2020
+
+> "An approach that does not view graphene's insolubility as a limitation and thus utilizes pristine, unaltered graphite would have major advantages in terms of properties, cost, and environmental impact."
+> — Woltornist et al., Macromolecules, 2015
+
+> "The lack of good solvents for graphene has posed problems in the past, but the interfacial trapping relies on this insolubility."
+> — Woltornist et al., Carbon, 2015
+
+Pattern: acknowledge the conventional view, then invert it. The word "advantage" or "take advantage" often appears. This works because it's genuine, not rhetorical. The insolubility really is the mechanism.
+
+---
+
+## Blunt Conclusions
+
+Short, direct sentences that follow detailed analysis. The math or data earns the plainness.
+
+> "Benzene is thus a poor solvent for graphene."
+> — Oyer et al., JACS, 2012
+
+> "We never observe the formation of stacks with more than three sheets."
+> — Woltornist et al., ACS Nano, 2013
+
+> "All of these approaches pay a price in terms of degraded graphene properties."
+> — Woltornist et al., Macromolecules, 2015
+
+> "we find neither Ar purging nor extended mixing are necessary."
+> — Woltornist and Adamson, Ind. Eng. Chem. Res., 2016
+
+Pattern: after proving something through data or analysis, say it plainly. One sentence. No hedging.
+
+---
+
+## Control Experiments in Few Words
+
+Observations that carry scientific arguments without interpretation or commentary. Let the contrast speak.
+
+> "Polyethylene vials show graphene at the liquid interface, but no climbing."
+> — Woltornist et al., ACS Nano, 2013
+
+> "If, however, the heptane is allowed to evaporate, the heavier graphite will fall through the water and precipitate at the bottom of the vial, showing that the graphene is not simply suspended on the water by surface tension."
+> — Woltornist et al., ACS Nano, 2013
+
+> "There is no apparent water solubility with pristine hBN, while the hydroxylated material results in a cloudy suspension containing a small amount of precipitate on the bottom of the vial."
+> — Cui et al., Small, 2014
+
+> "Fabrics infused with nearly identical loadings of graphite but with one infused in both solvents and one infused with only heptane, a fortyfold difference in conductivity is observed."
+> — Woltornist et al., Carbon, 2015
+
+Pattern: describe what you did, describe what happened. The reader draws the conclusion. Don't editorialize.
+
+---
+
+## Mechanism Sentences
+
+Explaining why, not just what. Each sentence gives the reader a physical picture of the process.
+
+> "In this context graphene sheets can be viewed as two-dimensional surfactants with internal bending rigidity."
+> — Woltornist et al., Macromolecules, 2015
+
+> "This energy cost effectively traps the graphene sheets at the water/heptane interface."
+> — Woltornist et al., Macromolecules, 2015
+
+> "The size of the emulsion droplets is thus determined by a balance between the affinity of the graphene toward the solvent interface and the rigidity of the graphene sheets."
+> — Woltornist et al., Macromolecules, 2015
+
+> "Unlike molecular or even polymer surfactants, graphene is a rigid two-dimensional sheet. This morphology means that the more curved the solvent-solvent interface, the less effective the graphene is at covering the interface, as it resists bending."
+> — Liyanage et al., Langmuir, 2019
+
+> "Where they touch, they flatten, and press out the monomer."
+> — Liyanage et al., Langmuir, 2019
+
+> "The further restacking of graphene flakes is suppressed by an increase in aggregate bending energy."
+> — Woltornist et al., ACS Nano, 2013
+
+Pattern: name the competing forces or constraints. Good mechanism sentences identify *what opposes what* — affinity vs. rigidity, energy gain vs. bending penalty, spreading vs. restacking.
+
+---
+
+## Physical Analogies
+
+Grounding abstract structures in things the reader has seen or held.
+
+> "The cross-sectional surface is composed of dimples, much like a golf ball."
+> — Woltornist et al., Adv. Mater., 2017
+
+> "The picture of GO sheets as being islands of oxygen functionalized sp³ carbon in a sea of sp² carbon describes a material with both hydrophobic and hydrophilic regions."
+> — Zhang et al., Carbon, 2019
+
+> "This graphene 'sponge' contains no surfactants, polymer, or solvent residue and is continuous over the entire surface onto which it is cast."
+> — Oyer et al., JACS, 2012
+
+> "Graphene sheets 'climb' this surface to minimize the interfacial energy."
+> — Woltornist et al., ACS Nano, 2013
+
+Pattern: use the simplest physical image that's accurate. "Golf ball," "sponge," "climb," "islands in a sea." Quotes around metaphorical verbs acknowledge they're analogies without apologizing for them.
+
+---
+
+## Specificity Over Adjectives
+
+Numbers and concrete details that make adjectives unnecessary.
+
+> "The graphene film, even after centrifugation at forces greater than 300,000g, remains stable at the interface."
+> — Woltornist et al., ACS Nano, 2013
+
+> "The final inks contain only water, graphene, and alkanes and are prepared by simple shaking for 40 s using a bubble tea shaker."
+> — Chen et al., Scientific Reports, 2020
+
+> "A unique feature of this foam is that the amount of graphene required to produce this foam and achieve percolation is found experimentally to be less than 0.15% by mass."
+> — Woltornist et al., Adv. Mater., 2017
+
+> "reduction of the monomer concentration below 7.5 v/v % fails to yield microspheres with sufficient strength to be isolated"
+> — Liyanage et al., Langmuir, 2019
+
+> "the work required to displace a 100 × 100 nm graphene sheet from the water/styrene interface into the styrene phase to be 966 k_BT, sufficiently strong to trap graphene sheets at the water/styrene interface."
+> — Woltornist et al., Macromolecules, 2015
+
+Pattern: the number *is* the argument. "Remarkably stable" tells the reader nothing. 300,000g tells them everything.
+
+---
+
+## Honesty About Scope and Difficulty
+
+Acknowledging what's hard, what's unknown, or what wasn't tested. This builds credibility.
+
+> "The structure of GO sheets is not straightforward and is the topic of continued debate."
+> — Zhang et al., Carbon, 2019
+
+> "The goal of this review is to illustrate the range of characterization approaches used in investigations of GO, and not to criticize individual studies for their methods of GO characterization."
+> — Zhang et al., Carbon, 2019
+
+> "However, creating two polyHIPEs where the sole difference is the presence or absence of graphene is not straightforward."
+> — Brown et al., J. Colloid Interface Sci., 2020
+
+> "The state of hBN is much like that of graphite before methods of large-scale functionalization and exfoliation were developed."
+> — Cui et al., Small, 2014
+
+Pattern: say what you don't know, what you didn't do, or what the field hasn't solved. Readers trust writers who are honest about boundaries.
+
+---
+
+## Listing What's Absent
+
+Sometimes the most powerful description is what the material or method *doesn't* require.
+
+> "This graphene 'sponge' contains no surfactants, polymer, or solvent residue and is continuous over the entire surface onto which it is cast."
+> — Oyer et al., JACS, 2012
+
+> "No additives or chemical modification of the graphite is required, and electrical conductivities an order of magnitude higher than previous approaches are achieved."
+> — Woltornist et al., Carbon, 2015
+
+> "Our approach utilizes the insolubility of graphene/graphite in both water and organic solvents and so does not require oxidation, reduction, surfactants, high boiling solvents, chemical functionalization, or the input of large amounts of mechanical energy or heat."
+> — Woltornist et al., Macromolecules, 2015
+
+Pattern: listing what's absent emphasizes simplicity more effectively than claiming simplicity. "Simple method" is a claim. "No surfactants, no reduction, no high-boiling solvents" is evidence.
+
+---
+
+## Historical Positioning
+
+Placing the contribution in context by drawing parallels to known developments, not by claiming novelty.
+
+> "The state of hBN is much like that of graphite before methods of large-scale functionalization and exfoliation were developed."
+> — Cui et al., Small, 2014
+
+> "The chemistry used to form GO does not work with hBN as hBN is very resistant to oxidation."
+> — Cui et al., Small, 2014
+
+> "While independently both benzene and hexafluorobenzene have been shown to be less than optimal solvents for graphene solution stabilization, their equimolar mixture provides a structured solvent fundamentally different than either solvent separately."
+> — Oyer et al., JACS, 2012
+
+Pattern: position by contrast with what exists, not by claiming novelty. "The state of hBN is much like that of graphite before..." tells the reader exactly where this work sits without using the word "novel."
