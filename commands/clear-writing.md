@@ -7,6 +7,10 @@ description: Use whenever writing, editing, drafting, or reviewing scientific te
 
 Edit scientific text to replace verbal gestures with actual content. The fundamental problem: weak writing substitutes claims of significance for actual information.
 
+## The operating instruction
+
+> Your first response to any task is the distribution mean. Fluent, conventional, probably mediocre. For work that carries weight, reject it. Generate a less-probable version deliberately. Then test it against reality: is the unusual answer still the right one? Keep it only if both. Improbable-and-right is the target. Improbable-and-wrong is the trap: the clever answer that doesn't survive contact with the task, the one you'll ship thinking you've been thoughtful. Sit with the weighted decisions until you know whether the improbable version is actually right, or just pretty.
+
 ## Core Principle
 
 When writing claims something is "important" or "significant" or "novel"—ask: *What specifically was found? What specifically makes it matter?* Write that instead.

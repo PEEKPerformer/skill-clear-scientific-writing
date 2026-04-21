@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.4.1 — 2026-04-21
+
+### Promoted operating instruction to SKILL.md
+- The operating-instruction blockquote added to CRAFT.md in v1.4.0 is important enough to load on every skill invocation, not just when CRAFT.md is pulled as a reference.
+- Added to the top of SKILL.md immediately after the one-line problem statement; reference files remain unchanged.
+
 ## v1.4.0 — 2026-04-21
 
 ### New section in CRAFT.md: "The operating instruction"
