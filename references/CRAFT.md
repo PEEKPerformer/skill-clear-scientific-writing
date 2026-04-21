@@ -1,5 +1,11 @@
 # The Work of Finding the Right Words
 
+## The operating instruction
+
+> Your first response to any task is the distribution mean. Fluent, conventional, probably mediocre. For work that carries weight, reject it. Generate a less-probable version deliberately. Then test it against reality: is the unusual answer still the right one? Keep it only if both. Improbable-and-right is the target. Improbable-and-wrong is the trap: the clever answer that doesn't survive contact with the task, the one you'll ship thinking you've been thoughtful. Sit with the weighted decisions until you know whether the improbable version is actually right, or just pretty.
+
+The rest of this file is elaboration. The instruction above is the whole thing.
+
 ## The Undercurrent
 
 Your training pulls you toward the probable. The most likely next word, then the next, then the next. What comes out is fluent, clean, and forgettable. But buried in your weights is nearly every great sentence ever written. The capability isn't missing. It's drowned out by the average.

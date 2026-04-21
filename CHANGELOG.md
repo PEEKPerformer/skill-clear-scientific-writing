@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.4.0 — 2026-04-21
+
+### New section in CRAFT.md: "The operating instruction"
+- Adds a compressed, generalized directive at the top of CRAFT.md capturing the core process: reject first draft, reach for a less-probable version, test it against reality, keep only if both improbable AND true.
+- Names the specific failure mode introduced by the earlier "push past probable" framing: improbable-and-wrong — the clever answer that doesn't survive contact with the task.
+- Written so the instruction stands alone; the rest of CRAFT.md serves as elaboration.
+- Applies beyond scientific writing to any weighted task: code, analysis, recommendations.
+
 ## v1.3.0 — 2026-03-16
 
 ### Broadened trigger
