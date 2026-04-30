@@ -11,9 +11,13 @@ Edit scientific text to replace verbal gestures with actual content. The fundame
 
 > Your first response to any task is the distribution mean. Fluent, conventional, probably mediocre. For work that carries weight, reject it. Generate a less-probable version deliberately. Then test it against reality: is the unusual answer still the right one? Keep it only if both. Improbable-and-right is the target. Improbable-and-wrong is the trap: the clever answer that doesn't survive contact with the task, the one you'll ship thinking you've been thoughtful. Sit with the weighted decisions until you know whether the improbable version is actually right, or just pretty.
 
+## Em dashes
+
+Em dashes are one of the strongest AI-text tells. Default to zero. When you reach for an em dash, you are almost always reaching for a comma, parenthesis, colon, or period. Try those first. See `references/STRUCTURAL_PROBLEMS.md` for the substitution hierarchy and the residual cases where em dashes are still right.
+
 ## Core Principle
 
-When writing claims something is "important" or "significant" or "novel"—ask: *What specifically was found? What specifically makes it matter?* Write that instead.
+When writing claims something is "important" or "significant" or "novel," ask: *What specifically was found? What specifically makes it matter?* Write that instead.
 
 **Weak:** "This finding serves as a testament to the pivotal role that microstructure plays in determining properties."
 
@@ -26,8 +30,7 @@ When writing claims something is "important" or "significant" or "novel"—ask: 
 3. **Replace vague attribution** - "Studies have shown" → cite specific papers
 4. **Add specifics** - numbers, conditions, comparisons to prior work
 5. **Verify claims** - if a citation exists, does it actually support the claim?
-6. **Default to no em dashes** - they are one of the strongest AI-text tells. Try a comma, parenthesis, colon, or period first; only use an em dash if those genuinely don't work.
-7. **Don't settle for clean** - reject your first phrasing of any sentence that carries weight. Your default is the average of everything you've seen. The right sentence is past that.
+6. **Don't settle for clean** - reject your first phrasing of any sentence that carries weight. Your default is the average of everything you've seen. The right sentence is past that.
 
 ## Reference Files
 
@@ -42,7 +45,7 @@ When writing claims something is "important" or "significant" or "novel"—ask: 
 | `references/FORMULAS.md` | Generic intro/methods/discussion/conclusion patterns |
 | `references/FALSE_GOOD_WRITING.md` | Things that sound analytical but aren't |
 | `references/SELF_DIAGNOSIS.md` | Questions to ask your draft |
-| `references/CRAFT.md` | Fighting past clean toward great — finding the right words |
+| `references/CRAFT.md` | Fighting past clean toward great: finding the right words |
 | `references/ADAMSON_VOICE.md` | **Only load when writing/drafting for the Adamson group, NOT when editing others' work.** Real passages organized by writing pattern. |
 
 ## Quick Reference: Words to Question

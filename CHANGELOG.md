@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.4.3 — 2026-04-30
+
+### Promoted em-dash guidance to its own top-level section in SKILL.md
+- v1.4.2 added em dashes as checklist item 6, but the issue is prominent enough (and the user's specific complaint about Claude's recurring tic) that a buried checklist item is the wrong placement.
+- New "## Em dashes" section now sits between the operating instruction and the core principle. The checklist item has been removed to avoid redundancy.
+- Cleaned up the two em dashes that existed inside SKILL.md itself (Core Principle line and the CRAFT.md row of the Reference Files table). Eating own dog food.
+
 ## v1.4.2 — 2026-04-30
 
 ### Stronger em-dash guidance
