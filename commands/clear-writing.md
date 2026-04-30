@@ -26,7 +26,8 @@ When writing claims something is "important" or "significant" or "novel"—ask: 
 3. **Replace vague attribution** - "Studies have shown" → cite specific papers
 4. **Add specifics** - numbers, conditions, comparisons to prior work
 5. **Verify claims** - if a citation exists, does it actually support the claim?
-6. **Don't settle for clean** - reject your first phrasing of any sentence that carries weight. Your default is the average of everything you've seen. The right sentence is past that.
+6. **Default to no em dashes** - they are one of the strongest AI-text tells. Try a comma, parenthesis, colon, or period first; only use an em dash if those genuinely don't work.
+7. **Don't settle for clean** - reject your first phrasing of any sentence that carries weight. Your default is the average of everything you've seen. The right sentence is past that.
 
 ## Reference Files
 

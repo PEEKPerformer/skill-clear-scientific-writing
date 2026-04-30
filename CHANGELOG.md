@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.4.2 — 2026-04-30
+
+### Stronger em-dash guidance
+- STRUCTURAL_PROBLEMS.md em-dash section rewritten. Previous guidance ("one or two per paragraph is plenty") was too permissive given how strongly em-dash overuse correlates with AI-generated text. New default is zero per page; one is plenty; three or more in a document reads as an AI fingerprint regardless of other writing quality.
+- Lists comma, parenthesis, colon, and period as the substitutions to try first, and gives the residual cases where em dashes are still right (interrupted dialogue, isolated emphatic aside, nested parenthetical conflict).
+- Added explicit reference to Wikipedia's WikiProject AI Cleanup, which lists em-dash overuse as a flag for AI-generated content.
+
+### New checklist item in SKILL.md
+- "Default to no em dashes" added as item 6 in the editing checklist so it loads on every skill invocation, not only when STRUCTURAL_PROBLEMS.md is pulled as a reference.
+
 ## v1.4.1 — 2026-04-21
 
 ### Promoted operating instruction to SKILL.md

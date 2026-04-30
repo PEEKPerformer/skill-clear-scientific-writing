@@ -50,14 +50,21 @@ This format destroys logical connections. Prose does this better: "The material 
 
 ## Em Dashes
 
-Em dashes (—) are useful for emphasis or interruption. Overuse creates breathless, fragmented prose.
+Default to zero. Em dashes are one of the strongest AI-text tells. LLMs use them several times more often than human writers in the same genre, in a recognizable "punched-up" cadence that reads as machine-generated even when individual sentences are otherwise fine. Wikipedia's WikiProject AI Cleanup lists em-dash overuse explicitly as a flag for AI-generated content.
 
-**Weak:** "The piezoresistive effect—a change in electrical resistance under mechanical strain—is well established in graphene composites—particularly those with high aspect ratio fillers—though the mechanisms—especially in foamed structures—remain poorly understood—a gap this paper aims to address."
+When you reach for an em dash, you are almost always reaching for a comma, parenthesis, colon, or period. Try those first.
 
-### Pick the Right Punctuation
+### What to use instead
 
-- Commas for light pauses: "The piezoresistive effect, a change in resistance under strain, is well established"
-- Parentheses for true asides: "The piezoresistive effect (change in resistance under strain) is well established"
-- Em dashes for emphasis: "One mechanism—pore wall buckling—had not been considered before"
+- **Comma** for a light pause or appositive: "The piezoresistive effect, a change in resistance under strain, is well established"
+- **Parentheses** for a true aside: "The piezoresistive effect (a change in resistance under strain) is well established"
+- **Colon** when the second half explains the first: "One mechanism had not been considered: pore wall buckling"
+- **Period** when the dash is being used to dodge a sentence break that should happen anyway
 
-One or two em dashes per paragraph is plenty; more suggests the prose needs restructuring.
+### When em dashes are still right
+
+There are real cases: interrupted dialogue, a single emphatic aside, a parenthetical that genuinely cannot use parentheses because they are already in use nearby. These are rare. The test: if removing the dash and substituting comma, colon, or period would change the meaning or seriously hurt the rhythm, keep the dash. Otherwise cut it.
+
+### Heuristic
+
+Zero em dashes per page is the right target. One on a page is plenty. Two is suspicious. Three or more in a document is an AI-text fingerprint regardless of how good the rest of the writing is.
