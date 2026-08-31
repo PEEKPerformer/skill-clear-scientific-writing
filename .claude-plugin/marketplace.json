@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "skill-clear-scientific-writing",
+  "description": "A Claude Code plugin that turns Claude into a scientific writing editor for papers, abstracts, methods, results, discussions, and grants.",
+  "owner": {
+    "name": "BrendenSkills",
+    "email": "brendenferland@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "clear-scientific-writing",
+      "source": "./"
+    }
+  ]
+}
